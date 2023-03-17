@@ -1,5 +1,3 @@
-# API
-
 ## ```enum hotwire_status_code```
 Status codes
 
